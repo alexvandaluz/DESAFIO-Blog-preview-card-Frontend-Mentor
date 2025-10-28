@@ -35,5 +35,4 @@ Variáveis CSS (:root)
 ## Como usar
 
 1. Clone o repositório:  
-```bash
-git clone https://github.com/alexvandaluz/social-links-profile.git
+https://alexvandaluz.github.io/DESAFIO-Blog-preview-card-Frontend-Mentor/
